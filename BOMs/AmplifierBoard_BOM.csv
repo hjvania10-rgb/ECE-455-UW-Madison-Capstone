@@ -1,0 +1,17 @@
+Manufacturer Part Number,Customer Reference,Description,Values,Quantity,DigiKey Part Number
+CC1210KKX7R9BB106,"C1, C10, C11","Ceramic capacitor, X7R, 50 V, 1210",10 uF,3,311-2035-1-ND
+C0805C472J5GACTU,"C2, C4","Ceramic capacitor, C0G/NP0, 50 V, 0805",4.7 nF,2,399-C0805C472J5GACTUCT-ND
+C0805C332J3GACTU,"C3, C5","Ceramic capacitor, C0G/NP0, 25 V, 0805",3.3 nF,2,399-C0805C332J3GACTUCT-ND
+C0805C104K5RACTU,"C6, C7, C8, C9, C12","Ceramic capacitor, X7R, 50 V, 0805",100 nF,5,399-C0805C104K5RACTUCT-ND
+TB007-508-02BE,"J1, J2, J3","Two-position screw terminal block, 5.08 mm pitch",2 positions; 5.08 mm pitch,3,102-6203-ND
+RC0805FR-0712R4L,R1,"Thick-film resistor, 1%, 0.125 W, 0805",12.4 ohm,1,311-12.4CRCT-ND
+RC0805FR-0733KL,"R2, R6","Thick-film resistor, 1%, 0.125 W, 0805",33 kohm,2,311-33.0KCRCT-ND
+RC0805FR-071KL,"R3, R7, R9","Thick-film resistor, 1%, 0.125 W, 0805",1 kohm,3,311-1.00KCRCT-ND
+RC0805FR-0716KL,"R4, R8","Thick-film resistor, 1%, 0.125 W, 0805",16 kohm,2,311-16.0KCRCT-ND
+RC0805FR-0782KL,R5,"Thick-film resistor, 1%, 0.125 W, 0805",82 kohm,1,311-82.0KCRCT-ND
+RC0805FR-0710RL,"R10, R11","Thick-film resistor, 1%, 0.125 W, 0805",10 ohm,2,311-10.0CRCT-ND
+3296W-1-102LF,RV1,"25-turn cermet trimmer potentiometer, through-hole",1 kohm,1,3296W-102LF-ND
+5000,"TP1, TP2, TP3, TP4","Keystone miniature loop test point, red, through-hole",+5V; -5V; SIGNAL IN; SIGNAL OUT,4,36-5000-ND
+AD8421ARZ-RL,U1,"Low-noise instrumentation amplifier, SOIC-8",AD8421ARZ,1,AD8421ARZ-RLCT-ND
+LT1678IS8#PBF,U2,"Dual low-noise operational amplifier, SOIC-8",LT1678,1,505-LT1678IS8#PBF-ND
+TEC 2-2421,U3,"Regulated DC/DC converter, 18-36 V input, +/-5 V output, 2 W",TEC 2-2421,1,1951-1420-ND
